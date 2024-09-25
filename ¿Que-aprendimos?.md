@@ -1,0 +1,3 @@
+Este proyecto nos dio buenas bases en comunicaciones punto a punto y en contror de motores, habilidades que nos ayudaran en gran medida en futuros proyectos, con respecto a estos, debemos tener en cuenta posibles contra tiempo y trabajar con un margen de tiempo mayor para evitar hacer recortes a ultimo minuto.
+
+Muy probablemente continue con este proyecto de manera personal, puesto que me intereso en gran manera la electronica que hay detras de la aeronautica, demas, son temas importantes en la carrera que estoy iniciando, puesto que abarcan temas desde señales digitales hasta el control de diferentes tipos de motores.
